@@ -1,7 +1,16 @@
 {
-  "updated_at": "2026-12-27T13:31:49Z",
+  "updated_at": "2026-12-28T16:53:25Z",
   "count": 24,
   "news": [
+    {
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "title_es": "Salvaguardias de criptanálisis dedicadas para Gemini",
+      "company": "gemini",
+      "published_at": "2026-12-27T14:50:31Z",
+      "summary": "",
+      "summary_es": "",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+    },
     {
       "title": "Animating worlds",
       "title_es": "Mundos imaginarios",
@@ -163,15 +172,6 @@
       "summary": "Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real-time audio and video conversation.",
       "summary_es": "Hoy estamos anunciando Gemini Live 1 y Gemini Live Duplex 1, empujando la frontera de la conversación de audio y video natural en tiempo real.",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
-    },
-    {
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "title_es": "Defensa cibernética de la frontera con Gemini Titanium",
-      "company": "gemini",
-      "published_at": "2026-12-16T16:00:00Z",
-      "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
-      "summary_es": "Gemini Titanium es nuestro modelo fronterizo de ciberseguridad con el rendimiento de vanguardia para la ciberdefensa.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
     },
     {
       "title": "Advancing the Model Hardware Standard with Arm",
